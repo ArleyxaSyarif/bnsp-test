@@ -106,8 +106,8 @@
                     <!-- Menu Desktop -->
                     <div class="hidden md:flex space-x-8 font-medium">
                         <a href="#home" class="hover:text-blue-400 transition duration-300">Beranda</a>
-                        <a href="#services" class="hover:text-blue-400 transition duration-300">Layanan</a>
-                        <a href="#about" class="hover:text-blue-400 transition duration-300">Tentang</a>
+                        <a href="#services" class="hover:text-blue-400 transition duration-300">Daftar Kelas</a>
+                        <a href="{{route('pemesanan.index')}}" class="hover:text-blue-400 transition duration-300">Daftar Pembeli</a>
                         <a href="#contact" class="hover:text-blue-400 transition duration-300">Kontak</a>
                     </div>
 
